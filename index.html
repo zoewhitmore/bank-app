@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <title>Bank — Поступления</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230ea5e9'/%3E%3Ctext x='50' y='60' font-size='56' text-anchor='middle' fill='white' font-family='Arial, Helvetica, sans-serif'%3E$%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar" role="banner">
+      <div class="brand" aria-label="Банк">
+        <span class="logo-dot" aria-hidden="true"></span>
+        Apex Bank
+      </div>
+      <button id="refresh" class="icon-button" aria-label="Обновить поступления">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M21 12a9 9 0 1 1-2.64-6.36" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M21 5v5h-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </header>
+
+    <main class="container" role="main">
+      <section class="hero">
+        <h1 class="title">Поступления</h1>
+        <p class="subtitle">USD · последние 7 дней</p>
+      </section>
+
+      <section class="card" aria-labelledby="tx-header">
+        <div class="card-header" id="tx-header">
+          <span>Недавние поступления</span>
+        </div>
+        <ul id="transactions" class="transactions" aria-live="polite" aria-busy="false"></ul>
+      </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+      <span>© <span id="year"></span> Apex Bank</span>
+      <span class="dot" aria-hidden="true">•</span>
+      <a href="#" rel="nofollow noopener">Безопасность</a>
+    </footer>
+
+    <noscript>
+      Для просмотра списка поступлений включите JavaScript.
+    </noscript>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+  </html>
+
+
